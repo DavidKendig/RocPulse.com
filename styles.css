@@ -6,7 +6,7 @@
 
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    background-color: #FF5A52;
+    background-color: #ee3e38;
     color: #FFFFFF;
     min-height: 100vh;
     display: flex;
@@ -57,7 +57,7 @@ h1 {
 
 .bio {
     font-size: 18px;
-    color: #FF9A95;
+    color: #FFFFFF;
     margin-top: 8px;
     font-weight: 500;
 }
