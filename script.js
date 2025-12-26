@@ -102,17 +102,6 @@ function init() {
         const button = createButton(link);
         container.appendChild(button);
     });
-
-    // Add parallax effect to profile image
-    const profileImg = document.getElementById('profileImg');
-    document.addEventListener('mousemove', (e) => {
-        const moveX = (e.clientX - window.innerWidth / 2) / 50;
-        const moveY = (e.clientY - window.innerHeight / 2) / 50;
-
-        if (profileImg.parentElement) {
-            profileImg.parentElement.style.transform = `translate(${moveX}px, ${moveY}px)`;
-        }
-    });
 }
 
 // Check if it's Christmas and add festive elements
