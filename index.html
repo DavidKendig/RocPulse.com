@@ -8,11 +8,119 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-menu">
+                <a href="#latest" class="nav-link" id="latestBtn">Latest</a>
+                <a href="#podcast" class="nav-link" id="podcastBtn">Podcast</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="mobile-menu">
+            <a href="#latest" class="mobile-link" id="latestBtnMobile">Latest</a>
+            <a href="#podcast" class="mobile-link" id="podcastBtnMobile">Podcast</a>
+            <a href="#about" class="mobile-link">About</a>
+        </div>
+    </nav>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="video-modal">
+        <div class="video-modal-content">
+            <span class="video-close">&times;</span>
+            <div id="videoContent" class="video-loading">Loading latest livestream...</div>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="aboutModal" class="video-modal">
+        <div class="video-modal-content about-modal-content">
+            <span class="about-close">&times;</span>
+            <div id="aboutContent" class="about-content">
+                <h2 class="about-mission">TO CAPTURE, CELEBRATE AND AMPLIFY THE PULSE OF ROCHESTER</h2>
+
+                <div class="about-section">
+                    <h3>WHO WE ARE</h3>
+                    <p>RocPulse is Rochester's vibrant voice for local culture, entertainment, and community stories. We bring you the excitement and energy that makes the Flower City pulse with life.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>WHY WE EXIST</h3>
+                    <p>Rochester has a heartbeat all its own - from its rich history to its innovative spirit. We exist to keep our finger on that pulse, sharing the moments, people, and events that make our city thrive.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>WHO WE SERVE</h3>
+                    <p>We create content for Rochesterians and friends of Rochester - locals who love their city, newcomers discovering what makes this place special, and anyone who wants to feel connected to our community's energy and excitement.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>WHAT WE PROVIDE</h3>
+                    <p>Our growing content library includes podcasts, video series, live streams, and community coverage across multiple platforms. We spotlight local voices, celebrate Rochester culture, and keep you connected to what's happening in the 585.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>CORE BELIEFS</h3>
+                    <p><strong>Community First:</strong> Rochester's strength lies in its people and their stories deserve to be heard.</p>
+                    <p><strong>Authentic Voice:</strong> We keep it real, celebrating both our triumphs and our challenges with honesty.</p>
+                    <p><strong>Local Pride:</strong> From garbage plates to Innovation Square, we embrace what makes Rochester unique.</p>
+                    <p><strong>Inclusive Platform:</strong> Every neighborhood, every voice contributes to the city's pulse.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>OUR STORY</h3>
+                    <p>RocPulse began with a simple idea: Rochester has incredible stories worth sharing. What started as a passion for documenting local culture has grown into a platform connecting thousands who share our love for this city. We're here to make sure the pulse of Rochester beats loud and proud.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="video-modal">
+        <div class="video-modal-content about-modal-content">
+            <span class="contact-close">&times;</span>
+            <div id="contactContent" class="about-content">
+                <h2 class="about-mission">GET IN TOUCH</h2>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
     <div class="container">
         <div class="profile-header">
-            <div class="profile-image">
-                <img src="RocPulseCropped1000.png" alt="RocPulse" id="profileImg">
-            </div>
+            <a href="https://www.youtube.com/@RocPulse" target="_blank" rel="noopener noreferrer" class="profile-image-link">
+                <div class="profile-image">
+                    <img src="RocPulseCropped1000.png" alt="RocPulse" id="profileImg">
+                </div>
+            </a>
             <h1>@RocPulse</h1>
             <p class="bio">The Pulse of Rochester</p>
         </div>
@@ -22,8 +130,14 @@
         </div>
 
         <footer class="footer">
-            <p>Copyright © RocPulse 2020-<span id="currentYear"></span></p>
+            <p>Copyright © RocPulse 2025-<span id="currentYear"></span></p>
         </footer>
+    </div>
+
+    <!-- QR Code -->
+    <div class="qr-code-container">
+        <div class="qr-code-label">View on Mobile</div>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://rocpulse.com&color=ffffff&bgcolor=ee3e38" alt="QR Code for RocPulse.com" class="qr-code">
     </div>
 
     <script src="script.js"></script>
